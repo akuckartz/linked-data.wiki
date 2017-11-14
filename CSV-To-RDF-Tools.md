@@ -1,5 +1,11 @@
 # Tools to convert CSV to RDF
 
+## Linked Pipes
+> LinkedPipes ETL is an RDF based, lightweight ETL tool
+
+* https://github.com/linkedpipes/etl
+* https://etl.linkedpipes.com/
+
 ## TARQL
 > SPARQL for Tables: Turn CSV into RDF using SPARQL syntax
 

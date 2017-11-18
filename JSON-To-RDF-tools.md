@@ -1,0 +1,1 @@
+* JARQL: http://jarql.linked.solutions/ and https://github.com/linked-solutions/jarql
